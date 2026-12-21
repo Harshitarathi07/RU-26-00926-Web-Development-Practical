@@ -1,0 +1,88 @@
+/* Basic page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0 0 8px 0;
+}
+
+/* Flexbox layout to arrange course sections */
+.course-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 30px;
+}
+
+/* Individual course section styling */
+.course-card {
+    background-color: #ffffff;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 10px;
+    width: 280px;
+    box-sizing: border-box;
+    transition: transform 0.2s, border-color 0.2s;
+}
+
+.course-card h2 {
+    color: #1e3a8a;
+    margin-top: 0;
+}
+
+/* Pseudo-class: hover effect on course section */
+.course-card:hover {
+    border-color: #1e3a8a;
+    transform: translateY(-5px);
+}
+
+/* Link styled as a button */
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 14px;
+    background-color: #1e3a8a;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+/* Pseudo-class: hover effect on link */
+.btn:hover {
+    background-color: #3b82f6;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #e2e8f0;
+    margin-top: 20px;
+}
+
+/* Media query for mobile screens */
+@media (max-width: 600px) {
+    .course-container {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px;
+    }
+
+    .course-card {
+        width: 90%;
+        margin: 8px 0;
+    }
+}
